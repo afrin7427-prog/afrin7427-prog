@@ -1,76 +1,122 @@
 <div align="center">
 
-# Hi, I'm Jannatul Afrin | আফরিন 👋
+![Jannatul Afrin Portfolio](https://raw.githubusercontent.com/afrin7427-prog/afrin7.portfolio/main/banner.png)
 
-**CSE undergraduate at AIUB · Data Analytics & Machine Learning for healthcare**
+# Jannatul Afrin | আফরিন
 
+**Data Analytics and Machine Learning**
+CSE undergraduate at AIUB, working on explainable machine learning for healthcare.
+
+[![CV](https://img.shields.io/badge/Download-CV-2563eb?style=for-the-badge)](CV.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jannatul-afrin-4b7865442/)
 [![Email](https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:afrinjannatul007@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=github)](https://github.com/afrin7427-prog/afrin7.portfolio)
+[![GitHub](https://img.shields.io/badge/GitHub-afrin7427--prog-181717?style=for-the-badge&logo=github)](https://github.com/afrin7427-prog)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## About
 
-- 🎓 BSc. in Computer Science & Engineering at **American International University-Bangladesh (AIUB)**, Dean's Award recipient
-- 🔬 Working on **explainable machine learning for healthcare**, including a co-authored paper on hypertension risk prediction
-- 🌐 Built web applications as part of team projects
-- 💼 **Open to Data Analyst and Data Science internships**, and to research collaborations
-- 📍 Dhaka, Bangladesh
+I am a Computer Science and Engineering undergraduate at **American International University-Bangladesh (AIUB)** and a recipient of the **Dean's Award**. I am interested in data analytics and machine learning, particularly their applications in healthcare, and I am currently involved in research in these areas, including a co-authored paper on explainable machine learning for hypertension risk prediction. In team projects I have also built web applications.
 
-## 🛠️ Toolkit
+**I am open to Data Analyst and Data Science internships, and to research collaborations.**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Also:** XGBoost · CatBoost · SHAP & LIME · Matplotlib & Seaborn · Grad-CAM · Google Colab · MySQL · Kali Linux · Cisco
-
-## 🔬 Featured Work
-
-| Project | What it does | Result | Stack |
-| ------- | ------------ | ------ | ----- |
-| [**Hypertension Risk Prediction**](https://github.com/afrin7427-prog/Machine-Learning-paper-) | Explainable XGBoost on 126,060 records (women's health) | 96.09% accuracy, 0.993 ROC-AUC | XGBoost, SHAP, LIME |
-| [**Maternal Health Risk Prediction**](https://github.com/afrin7427-prog/DS) | Six-model comparison across 30,000 records, three risk levels | 96.44% accuracy, 0.95 macro F1 | Scikit-learn, XGBoost, CatBoost, SHAP |
-| [**Tomato Leaf Disease CNN**](https://github.com/afrin7427-prog/Tomato-Leaf-Disease-CNN) | Classifies 6,557 leaf images into six classes | 96.75% test accuracy | PyTorch, Torchvision |
-| [**Lostly**](https://github.com/afrin7427-prog/WEBTECH-PROJECT) | Lost & found web app for Bangladesh with automatic matching | Team project | PHP, MySQL, Bootstrap 5 |
-| [**FoodShare**](https://github.com/afrin7427-prog/FOOD-SHARE) | Secure food redistribution with role-based access and 2FA | Team project | HTML, CSS, JavaScript |
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Jannatul's GitHub stats](https://github-readme-stats.vercel.app/api?username=afrin7427-prog&show_icons=true&hide_border=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=afrin7427-prog&layout=compact&hide_border=true)
-
-</div>
-
-## 📫 Get in Touch
-
-- 📧 [afrinjannatul007@gmail.com](mailto:afrinjannatul007@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/jannatul-afrin-4b7865442/)
-- 📄 CV available in my [portfolio repository](https://github.com/afrin7427-prog/afrin7.portfolio/blob/main/CV.pdf)
+This repository holds the source code of my personal portfolio website.
 
 ---
 
+## Research
+
+| Project | Summary | Stack | Status | Code |
+| ------- | ------- | ----- | ------ | ---- |
+| **Explainable XGBoost for Hypertension Risk Prediction in Women** | XGBoost model trained on 126,060 records using lifestyle, socioeconomic and hormone-related factors, explained with SHAP and LIME. Reached **96.09% accuracy** and **0.993 ROC-AUC**. Co-authored with Md. Fahad Hasan and Israt Jahan Anamika. | XGBoost, SHAP, LIME | Co-author, ongoing | [Repository](https://github.com/afrin7427-prog/Machine-Learning-paper-) |
+| **Maternal Health Risk Prediction** | Six-model comparison classifying 30,000 records into low, moderate and high risk. Reached **96.44% accuracy** and **0.95 macro F1**. | Python, Scikit-learn, XGBoost, CatBoost, SHAP | Ongoing | [Repository](https://github.com/afrin7427-prog/DS) |
+| **Tomato Leaf Disease Classification with CNN** | PyTorch CNN that sorts 6,557 tomato leaf images into six classes, with **96.75% test accuracy** so far. | Python, PyTorch, Torchvision, Google Colab | Ongoing | [Repository](https://github.com/afrin7427-prog/Tomato-Leaf-Disease-CNN) |
+
+## Projects
+
+| Project | Summary | Stack | Code |
+| ------- | ------- | ----- | ---- |
+| **Lostly: Lost & Found Web App for Bangladesh** | Lost-and-found platform with automatic matching of lost and found reports. Team project. | PHP, MySQL, Bootstrap 5 | [Repository](https://github.com/afrin7427-prog/WEBTECH-PROJECT) |
+| **FoodShare: Secure Food Redistribution Platform** | Donor-to-charity platform with role-based access and two-factor authentication. Team project. | HTML5, CSS3, JavaScript | [Repository](https://github.com/afrin7427-prog/FOOD-SHARE) |
+
+---
+
+## Toolkit
+
+| Area | Tools |
+| ---- | ----- |
+| **Programming** | Python, SQL, R, C++, Java, PHP, JavaScript, HTML5 & CSS3 |
+| **Machine learning** | Regression, Classification, Clustering, Ensembles, Deep Learning, Explainable AI |
+| **ML libraries** | Scikit-learn, XGBoost, CatBoost, PyTorch, TensorFlow, SHAP & LIME |
+| **Data analysis** | Pandas & NumPy, Matplotlib & Seaborn, EDA, Data Cleaning, Healthcare Analytics |
+| **Computer vision** | Image Processing, Feature Extraction, CNNs, Transfer Learning, Object Detection, Grad-CAM |
+| **Networking & tools** | Kali Linux & VirtualBox, Metasploitable2, Cisco, Git & GitHub, Jupyter & Google Colab, MySQL & Microsoft Office |
+
+## Education
+
+- **BSc. in Computer Science & Engineering**, American International University-Bangladesh (AIUB), 2023 to present. Dean's Award.
+- **SSC & HSC in Science**, Mirpur Cantonment Public School and College, 2015 to 2021.
+
+---
+
+## About This Repository
+
+The portfolio is a static site with no framework or build step.
+
+```
+afrin7.portfolio/
+├── index.html        # Page content
+├── style.css         # Styling
+├── script.js         # Active section highlighting (IntersectionObserver)
+├── CV.pdf            # Downloadable CV
+├── banner.png        # README banner
+├── hero-*.jpg        # Hero section photos
+├── portrait-*.jpg    # Portrait photos
+├── backdrop.jpg      # Background image
+├── plate-*.svg       # Project illustrations
+└── jannatul-afrin-portfolio_*   # Social media ad exports
+```
+
+**Run locally**
+
+```bash
+git clone https://github.com/afrin7427-prog/afrin7.portfolio.git
+cd afrin7.portfolio
+# open index.html in a browser, or:
+npx serve .
+```
+
+<details>
+<summary><b>Social media ad exports</b></summary>
+
+<br>
+
+Built from the portfolio hero banner (kicker "Portfolio", name, two role lines, and the af / rin / আফরিন wordmark with four photo tiles). Copy, photos and colours are the same in every size; only the layout changes.
+
+| Placement | Ratio | Pixels | Files |
+| --------- | ----- | ------ | ----- |
+| Instagram / Facebook feed | 1:1 | 1440 × 1440 | `jannatul-afrin-portfolio_1x1_1440x1440` (.jpg, .png) |
+| Instagram / Facebook feed (mobile) | 4:5 | 1440 × 1800 | `jannatul-afrin-portfolio_4x5_1440x1800` (.jpg, .png) |
+| Stories / Reels / WhatsApp Status | 9:16 | 1080 × 1920 | `jannatul-afrin-portfolio_9x16_1080x1920` (.jpg, .png) |
+
+For 9:16, all text sits between the top 14% and bottom 35% and at least 6% in from each side, so app buttons and captions do not cover it. PNG is lossless and JPG is smaller for upload; all files are far under Meta's 30 MB image limit.
+
+</details>
+
+---
+
+## Contact
+
+- **Email:** [afrinjannatul007@gmail.com](mailto:afrinjannatul007@gmail.com)
+- **Phone:** +880 1915-791405
+- **LinkedIn:** [jannatul-afrin](https://www.linkedin.com/in/jannatul-afrin-4b7865442/)
+- **GitHub:** [@afrin7427-prog](https://github.com/afrin7427-prog)
+- **Location:** Dhaka, Bangladesh
+
 <div align="center">
 
-*Turning health data into models people can trust.*
+© 2026 Jannatul Afrin
 
 </div>
